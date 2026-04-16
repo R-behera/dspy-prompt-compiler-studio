@@ -1,0 +1,114 @@
+{
+  "slug": "dspy-prompt-compiler-studio",
+  "title": "DSPy Prompt Compiler Studio",
+  "project_type": "llm",
+  "domain": "Prompt and Workflow Optimization",
+  "summary": "Create an LLM optimization studio that tracks prompt modules, quality gains, and cost-latency tradeoffs in a production-friendly UI.",
+  "tags": [
+    "dspy",
+    "prompting",
+    "llm",
+    "optimization"
+  ],
+  "accent": "#2c72c8",
+  "secondary_accent": "#8aa92c",
+  "dashboard_metrics": [
+    {
+      "label": "Resolution Rate",
+      "value": "63%",
+      "delta": "+5.8%"
+    },
+    {
+      "label": "Answer Quality",
+      "value": "88%",
+      "delta": "+2.2%"
+    },
+    {
+      "label": "Ops Time Saved",
+      "value": "17h",
+      "delta": "+3h"
+    }
+  ],
+  "sample_features": {
+    "query": "Summarize the highest priority risk and recommended next step.",
+    "audience": "ops"
+  },
+  "sample_metrics": {
+    "acquisition": 52.8,
+    "activation": 49.0,
+    "retention": 59.6,
+    "revenue": 100.6
+  },
+  "knowledge_base": [
+    "DSPy Prompt Compiler Studio is positioned as a Prompt and Workflow Optimization starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.",
+    "The primary value proposition is: Create an LLM optimization studio that tracks prompt modules, quality gains, and cost-latency tradeoffs in a production-friendly UI.",
+    "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.",
+    "Typical stakeholders include analytics, operations, product, and leadership teams working on dspy, prompting, llm, optimization.",
+    "Source paper: DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+    "Official repo: https://github.com/stanfordnlp/dspy",
+    "Production differentiation focus: Wrap the upstream prompt and workflow optimization capability in a reviewable operator workflow instead of a single demo script.; Surface latency, quality, and execution traces so the system feels deployment-ready rather than experimental.; Design a distinct UI and reporting layer that makes the project portfolio-friendly and easier to explain."
+  ],
+  "research_key": "dspy-prompt-compiler-studio",
+  "research_score": 9.805,
+  "paper_title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+  "paper_url": "https://arxiv.org/abs/2310.03714",
+  "repo_url": "https://github.com/stanfordnlp/dspy",
+  "repo_org": "stanfordnlp",
+  "why_high_score": [
+    "Official or primary upstream repo with 33731 GitHub stars.",
+    "Active maintenance signal with recent push at 2026-04-16T00:49:05Z.",
+    "DSPy: The framework for programming\u2014not prompting\u2014language models"
+  ],
+  "differentiation_hooks": [
+    "Wrap the upstream prompt and workflow optimization capability in a reviewable operator workflow instead of a single demo script.",
+    "Surface latency, quality, and execution traces so the system feels deployment-ready rather than experimental.",
+    "Design a distinct UI and reporting layer that makes the project portfolio-friendly and easier to explain."
+  ],
+  "app_archetype": "copilot",
+  "ui_profile": {
+    "layout": "board",
+    "surface": "mist",
+    "font_stack": "\"Avenir Next\", \"Segoe UI\", sans-serif",
+    "radius": 23,
+    "shadow": 63,
+    "eyebrow_style": "outline",
+    "module_columns": 2,
+    "hero_align": "center",
+    "headline_mode": "normal"
+  },
+  "app_modules": [
+    {
+      "label": "Workflow 01",
+      "title": "Routing Simulator",
+      "description": "Preview how a request gets prioritized or routed through the workflow.",
+      "endpoint": "/score",
+      "input_mode": "json",
+      "cta": "Simulate Route",
+      "prefill": "{\n  \"features\": {\n    \"query\": \"Summarize the highest priority risk and recommended next step.\",\n    \"audience\": \"ops\"\n  }\n}",
+      "hint": "Routing score and top signals will appear here.",
+      "span": "normal"
+    },
+    {
+      "label": "Workflow 02",
+      "title": "Operator Brief",
+      "description": "Generate a concise recommended action set for the current workflow state.",
+      "endpoint": "/recommend",
+      "input_mode": "json",
+      "cta": "Generate Brief",
+      "prefill": "{\n  \"prompt\": \"Recommend the next best action for DSPy Prompt Compiler Studio.\",\n  \"features\": {\n    \"query\": \"Summarize the highest priority risk and recommended next step.\",\n    \"audience\": \"ops\"\n  },\n  \"metrics\": {\n    \"acquisition\": 52.8,\n    \"activation\": 49.0,\n    \"retention\": 59.6,\n    \"revenue\": 100.6\n  }\n}",
+      "hint": "Operator brief and recommended actions will appear here.",
+      "span": "wide"
+    },
+    {
+      "label": "Workflow 03",
+      "title": "Grounded Prompt",
+      "description": "Ask a targeted question and inspect the support context behind the answer.",
+      "endpoint": "/query",
+      "input_mode": "text",
+      "cta": "Run Prompt",
+      "prefill": "What is the top priority recommendation for DSPy Prompt Compiler Studio?",
+      "hint": "Grounded answer and context excerpts will appear here.",
+      "span": "normal"
+    }
+  ]
+}
